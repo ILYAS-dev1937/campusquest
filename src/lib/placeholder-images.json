@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-avatar",
+      "description": "Student RPG Hero Avatar",
+      "imageUrl": "https://picsum.photos/seed/hero8/400/400",
+      "imageHint": "fantasy student avatar"
+    },
+    {
+      "id": "boss-midterm",
+      "description": "The Midterm Monster boss",
+      "imageUrl": "https://picsum.photos/seed/boss1/600/400",
+      "imageHint": "fantasy monster monster"
+    },
+    {
+      "id": "achievement-badge",
+      "description": "Fantasy golden achievement badge",
+      "imageUrl": "https://picsum.photos/seed/badge2/200/200",
+      "imageHint": "gold trophy badge"
+    }
+  ]
+}
